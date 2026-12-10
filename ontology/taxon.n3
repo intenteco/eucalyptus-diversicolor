@@ -1,0 +1,21 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/eucalyptus-diversicolor> a eco:WoodyCanopySpecimen ;
+    dct:title "Eucalyptus diversicolor (Karri)" ;
+    dwc:scientificName "Eucalyptus diversicolor" ;
+    dwc:vernacularName "Karri" ;
+    dwc:order "Myrtales" ;
+    dwc:family "Myrtaceae" ;
+    eco:adultHeightM "60.0"^^xsd:decimal ;
+    eco:canopyWidthM "14.4"^^xsd:decimal ;
+    eco:rootDepthM "4.8"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:swayHz "0.11"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-diversicolor#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-diversicolor#socket_blossom> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-diversicolor#socket_root> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-diversicolor#socket_inspect> .
