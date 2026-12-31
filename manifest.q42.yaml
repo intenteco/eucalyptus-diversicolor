@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/eucalyptus-diversicolor"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/eucalyptus-diversicolor"
 "@type": "HypermediaAssetManifest"
 name: "eucalyptus-diversicolor"
 slug: "eucalyptus-diversicolor"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:72a5158867ff8bc0cb3bc9a26789b64c4cbab7e17fdbf78bdd83c090c7d03141"
   pre_upgrade_sha256: "72a5158867ff8bc0cb3bc9a26789b64c4cbab7e17fdbf78bdd83c090c7d03141"
+
+spatial_boundaries:
+  aabb_min_m: [-5.079, 0.0, -5.1586]
+  aabb_max_m: [5.039, 57.5392, 5.1107]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

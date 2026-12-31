@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1642432,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-diversicolor\\dist\\eucalyptus-diversicolor.10d",
+    "path": "\\/?/<workspace>/eco-intent/eucalyptus-diversicolor/dist/eucalyptus-diversicolor.10d",
     "sha256": "6e24ad2f1667a4159a30e6d86250bbee3f3a13feb889b5cf955350e04aa420f6"
   },
   "textures": {
