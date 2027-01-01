@@ -2,26 +2,26 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      5.036600112915039,
-      57.53919982910156,
-      5.102323055267334
+      5.039039611816406,
+      57.54482650756836,
+      5.110716819763184
     ],
     "bounds_min": [
-      -5.075594425201416,
-      0.0,
-      -5.153064727783203
+      -5.078977108001709,
+      -0.001973956823348999,
+      -5.15856409072876
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 83.69773864746094,
+    "camera_distance": 83.71292114257812,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      -0.019497156143188477,
-      28.76959991455078,
-      -0.02537083625793457
+      -0.019968748092651367,
+      28.771427154541016,
+      -0.023923635482788086
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 61,
+    "holo_segment_count": 59,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 83.69773864746094,
+    "requested_camera_distance": 83.71292114257812,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 122848,
-    "vertex_count": 62081,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 9018,
+    "vertex_count": 5166,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1642432,
-    "path": "\\/?/<workspace>/eco-intent/eucalyptus-diversicolor/dist/eucalyptus-diversicolor.10d",
-    "sha256": "6e24ad2f1667a4159a30e6d86250bbee3f3a13feb889b5cf955350e04aa420f6"
+    "bytes": 1392768,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\eucalyptus-diversicolor\\subd\\export\\eucalyptus-diversicolor-pbr.10d",
+    "sha256": "46902785df8a4ddb41a527f8d1acb79e2c47c7d1a1e0b6d29e8c998369e8bfa7"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 131577,
-      "camera_distance_applied": 83.69773864746094,
-      "camera_distance_requested": 83.69773864746094,
+      "bytes": 4737019,
+      "camera_distance_applied": 83.71292114257812,
+      "camera_distance_requested": 83.71292114257812,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        -0.019497156143188477,
-        28.76959991455078,
-        -0.02537083625793457
+        -0.019968748092651367,
+        28.771427154541016,
+        -0.023923635482788086
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "49cbf10bd65f0767edd6e60529de97a53c1b0561e5719cff0abbff6f38737363",
+      "sha256": "3b9c8f6c8ac091282b2ce844f87407252278acb23202b258aa2817f5906b2511",
       "width": 2048
     },
     {
-      "bytes": 131410,
-      "camera_distance_applied": 83.69773864746094,
-      "camera_distance_requested": 83.69773864746094,
+      "bytes": 4730257,
+      "camera_distance_applied": 83.71292114257812,
+      "camera_distance_requested": 83.71292114257812,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.019497156143188477,
-        28.76959991455078,
-        -0.02537083625793457
+        -0.019968748092651367,
+        28.771427154541016,
+        -0.023923635482788086
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "1874f5b02e42e04eb8f691bdc7da1dc4b59cfb6e2e52d21167637f4549e74b82",
+      "sha256": "d29dfe139075a9e0dc0061da5a4fc34cec7209fb0a72f076d1817f58fb942426",
       "width": 2048
     },
     {
-      "bytes": 130160,
-      "camera_distance_applied": 83.69773864746094,
-      "camera_distance_requested": 83.69773864746094,
+      "bytes": 4731233,
+      "camera_distance_applied": 83.71292114257812,
+      "camera_distance_requested": 83.71292114257812,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.019497156143188477,
-        28.76959991455078,
-        -0.02537083625793457
+        -0.019968748092651367,
+        28.771427154541016,
+        -0.023923635482788086
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "ed77826fb5376720a63861a9d1569c091b320e35908d4ddbd4d934e5a793f647",
+      "sha256": "a6333d1b395f8d5c3cf1b54848696e55fac3773d95fdd53147d3330155b010d2",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-25",
-  "slug": "eucalyptus-diversicolor",
-  "inspected_by_generator": false
+  ]
 }
