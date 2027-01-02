@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1395904,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-diversicolor\\dist\\eucalyptus-diversicolor-pbr.10d",
+    "path": "eucalyptus-diversicolor/dist/eucalyptus-diversicolor-pbr.10d",
     "sha256": "094b74bf998f53e31ca725c712cbdd5a3b646a10b8e63099413651a1d744b888"
   },
   "textures": {
     "asset_key": "outputs/eucalyptus-diversicolor-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-diversicolor\\dist\\eucalyptus-diversicolor.hmc",
+    "hmc_path": "eucalyptus-diversicolor/dist/eucalyptus-diversicolor.hmc",
     "hmc_sha256": "596fa5699ecaa392f3e6655bb01ea2d562a54c6bf1b2d5ebefdfe20968307123",
     "requested": 0,
     "resident": 0
